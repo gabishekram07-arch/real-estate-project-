@@ -1,0 +1,7 @@
+Outdoor HDR lighting / sky:
+Kloofendal 48d Partly Cloudy (Pure Sky), by Poly Haven.
+Source: https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Original 1K HDR: https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr
+License: CC0 1.0 Universal (public domain dedication).
+https://creativecommons.org/publicdomain/zero/1.0/
+The environment is bundled locally; the deployed site makes no request to Poly Haven.
